@@ -1,0 +1,7 @@
+{
+  "name": "EasySell Clone - High Converting Order Form",
+  "description": "A high-fidelity clone of the EasySell Shopify order form, built with React and Tailwind CSS. Features bundle selection, real-time total calculation, countdown timers, and Gemini-powered marketing copy optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
